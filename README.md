@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner2.svg" alt="Ruben López  — server" width="100%"/>
+<img src="banner2.svg" alt="Ruben López — server" width="100%"/>
 
 <p>
   <img src="https://img.shields.io/badge/Estudiante-UMG-2c5364?style=for-the-badge" alt="Universidad Mariano Gálvez"/>
@@ -17,18 +17,28 @@
 
 Soy Ruben, estudiante de Ingeniería en Sistemas en la **Universidad Mariano Gálvez de Guatemala**. Uso esta cuenta para mis capacitaciones y proyectos de curso: control de versiones con Git, patrones MVC, manejo de reportes y trabajos en equipo.
 
-Mis proyectos personales, fuera de la universidad, los llevo en mi otra cuenta 👉 **[@LuchCodeDev](https://github.com/LuchCodeDev)**
+| | |
+|---|---|
+| 🏫 Universidad | Mariano Gálvez de Guatemala |
+| 📚 Capacitaciones | Git/GitHub · MVC · DLL · Reportes |
+| 🤝 Proyectos en equipo | Campeonato de Polideportivo |
+| 🌱 Siempre | Aprendiendo buenas prácticas de desarrollo |
 
-- 🏫 Universidad Mariano Gálvez de Guatemala
-- 📚 Capacitaciones en curso: Git/GitHub, MVC, manejo de DLL, reportes
-- 🤝 Proyectos en equipo (ej. Campeonato de Polideportivo)
-- 🌱 Aprendiendo buenas prácticas de desarrollo
+<table>
+<tr>
+<td width="72" align="center" valign="top">
+  <img src="https://github.com/LuchCodeDev.png" width="56" height="56" style="border-radius:50%"/>
+</td>
+<td valign="top">
 
-### 🔗 Conecta conmigo
+**¿Buscas mis proyectos personales?**
+Fuera de la universidad, los llevo en mi otra cuenta de GitHub.
 
-<p>
-  <a href="https://github.com/LuchCodeDev"><img src="https://img.shields.io/badge/Proyectos%20personales-LuchCodeDev-181717?style=for-the-badge&logo=github&logoColor=white" alt="Cuenta personal"/></a>
-</p>
+<a href="https://github.com/LuchCodeDev"><img src="https://img.shields.io/badge/Ver%20perfil-LuchCodeDev-39c5bb?style=for-the-badge&logo=github&logoColor=white" alt="Ver perfil de LuchCodeDev"/></a>
+
+</td>
+</tr>
+</table>
 
 ### 🛠️ Tech Stack
 
