@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ruben%20Armando%20L%C3%B3pez&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingenier%C3%ADa%20en%20Sistemas%20%E2%80%A2%20Universidad%20Mariano%20G%C3%A1lvez&descAlignY=55&descSize=16" width="100%"/>
+<img src="banner2.svg" alt="Ruben López  — server" width="100%"/>
 
 <p>
   <img src="https://img.shields.io/badge/Estudiante-UMG-2c5364?style=for-the-badge" alt="Universidad Mariano Gálvez"/>
   <img src="https://img.shields.io/badge/Guatemala-203a43?style=for-the-badge" alt="Guatemala"/>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=ruben0901204620&color=2c5364&style=for-the-badge&label=Visitas" alt="Contador de visitas"/>
+<img src="working.gif" width="380" alt="Working"/>
 
 </div>
 
@@ -35,18 +35,14 @@ Mis proyectos personales, fuera de la universidad, los llevo en mi otra cuenta �
 <p>
   <img src="https://skillicons.dev/icons?i=html,js,cs,mysql,git,github,vscode&theme=dark" alt="Tech stack"/>
 </p>
-
-### 📊 GitHub Analytics
-
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ruben0901204620&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com/?user=ruben0901204620&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
 </p>
 
-### 🏆 Trofeos
+### 📊 GitHub Streak
 
 <p>
-  <img src="https://github-profile-trophy.vercel.app/?username=ruben0901204620&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+  <img height="165" src="https://streak-stats.demolab.com/?user=ruben0901204620&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 <p align="center"><sub>Gracias por visitar mi perfil 🎓</sub></p>
